@@ -1,0 +1,73 @@
+HELP.md
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Frontend ###
+node_modules/
+dist/
+*.log
+
+### Spring Boot 설정 파일 ###
+application.properties
+application-*.properties
+application*.yml
+application*.yaml
+
+### 환경변수 ###
+.env
+.env.*
+!.env.example
+
+### IntelliJ 실행 설정 ###
+.run/
+
+### 채팅 첨부파일 ###
+/uploads/
+/backend/uploads/
+
+### macOS ###
+.DS_Store
+
+### 인증서 및 개인 키 ###
+*.pem
+*.key
+*.p12
+*.jks
+
+### 테스트 계정 정보가 포함된 SQL ###
+/Query.sql
+/backend/Query.sql

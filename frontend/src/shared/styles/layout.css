@@ -1,0 +1,144 @@
+.app-shell { min-height: 100dvh; display: flex; flex-direction: column; }
+.container { width: min(var(--container-width), calc(100% - 64px)); margin-inline: auto; }
+.demo-banner { min-height: 28px; display: flex; justify-content: center; align-items: center; background: #f0f4fb; color: #64738d; font-size: 12px; letter-spacing: .02em; border-bottom: 1px solid #e8edf5; }
+.site-header { background: white; border-bottom: 1px solid var(--color-border); position: relative; z-index: 20; }
+.header-inner { min-height: var(--header-height); display: flex; align-items: center; gap: 3rem; }
+.logo { display: inline-flex; align-items: center; gap: .5rem; font-family: var(--font-sans); font-size: 1.375rem; font-weight: 850; letter-spacing: -.06em; line-height: 1; white-space: nowrap; }
+.logo img { border-radius: 6px; }
+.main-nav { display: flex; gap: 1.9rem; align-self: stretch; }
+.main-nav > a { display: flex; align-items: center; position: relative; font-size: var(--text-sm); font-weight: 650; white-space: nowrap; }
+.main-nav > a:hover, .main-nav > a.active { color: var(--color-primary); }
+.main-nav > a.active::after { content: ''; position: absolute; bottom: 0; height: 3px; background: var(--color-primary); left: 0; right: 0; border-radius: 3px 3px 0 0; }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: .65rem; }
+.header-inner > .text-link { margin-left: auto; }
+
+/* 마이페이지 버튼 */
+.account-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .5rem .85rem;
+  border: 1px solid var(--color-border);
+  border-radius: 50px;
+  font-size: var(--text-xs);
+  font-weight: 650;
+  white-space: nowrap;
+}
+.chat-unread-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  margin-left: auto;
+  background-color: #ef4444;
+  color: #ffffff;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+
+.account-link > svg:first-child {
+  color: var(--color-primary);
+}
+
+/* [추가] 마이페이지 미확인 채팅 메시지 알림 */
+.chat-notification-dot {
+  position: absolute;
+  top: -2px;
+  right: 0;
+  width: 12px;
+  height: 12px;
+  background-color: #ef4444;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.mobile-menu { display: none; }
+.site-main { flex: 1; }
+.page-section { padding-block: 44px 64px; }
+.site-footer { border-top: 1px solid var(--color-border); background: white; margin-top: auto; }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; padding-block: 32px; }
+.site-footer .logo { font-size: 1.125rem; }
+.site-footer .logo img { width: 25px; height: 25px; }
+.site-footer p { font-size: var(--text-xs); color: var(--color-muted); margin-top: .75rem; }
+.footer-right { display: flex; gap: 2rem; color: var(--color-muted); font-size: var(--text-xs); }
+
+.workspace-layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 38px; padding-block: 40px 64px; min-height: 640px; }
+.account-sidebar { padding-right: 24px; border-right: 1px solid var(--color-border); }
+.account-sidebar > h2 { display: flex; align-items: center; gap: .6rem; font-size: var(--text-lg); padding: .5rem .6rem 1.5rem; }
+.account-sidebar > h2 svg { color: var(--color-primary); }
+.account-sidebar nav { display: flex; flex-direction: column; gap: .5rem; }
+.account-sidebar nav a { display: flex; gap: .8rem; align-items: center; padding: .75rem 1rem; font-size: var(--text-sm); font-weight: 650; border-radius: var(--radius-sm); }
+.account-sidebar nav a:hover { background: #f0f4fc; }
+.account-sidebar nav a.active { color: var(--color-primary); background: #e4edff; }
+
+.sidebar-note { margin: 5rem .5rem 0; padding-top: 1.3rem; border-top: 1px solid var(--color-border); }
+.sidebar-note .eyebrow { font-size: 10px; color: #8d9ab4; }
+.sidebar-note p { color: #8592ab; font-size: 13px; margin-top: .7rem; }
+
+.workspace-content { min-width: 0; }
+.workspace-content .page-heading { margin-bottom: 1.7rem; }
+.narrow-page { max-width: 820px; }
+.guide-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.guide-card { padding: 2rem; display: flex; flex-direction: column; gap: 1rem; align-items: flex-start; }
+.guide-card p { flex: 1; }
+.guide-footnote { color: var(--color-muted); margin-top: 2rem; font-size: var(--text-sm); }
+.settings-panel { padding: 2rem; }
+.settings-panel .info-list { margin-block: 1rem 2rem; }
+
+
+/* 반응형 1100px 이하 */
+@media (max-width: 1100px) {
+  .header-inner { gap: 1.5rem; }
+  .main-nav { gap: 1.2rem; }
+  .logout-button { display: none; }
+  .workspace-layout { grid-template-columns: 180px minmax(0, 1fr); gap: 24px; }
+  .account-sidebar { padding-right: 16px; }
+}
+
+
+/* 반응형 850px 이하 */
+@media (max-width: 850px) {
+  :root { --header-height: 72px; }
+  .container { width: calc(100% - 40px); }
+  .header-inner { gap: 1rem; }
+  .mobile-menu { display: inline-flex; }
+  .main-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; background: white; box-shadow: var(--shadow-md); padding: .75rem 1.25rem; border-bottom: 1px solid var(--color-border); }
+  .main-nav.is-open { display: flex; }
+  .main-nav a { padding: .9rem; }
+  .main-nav a.active::after { display: none; }
+  .main-nav a.active { background: var(--color-primary-soft); border-radius: var(--radius-sm); }
+  .workspace-layout { grid-template-columns: 1fr; padding-top: 20px; }
+  .account-sidebar { padding: 0 0 20px; border-right: 0; border-bottom: 1px solid var(--color-border); }
+  .account-sidebar > h2, .sidebar-note { display: none; }
+  .account-sidebar nav { flex-direction: row; flex-wrap: wrap; gap: .5rem; }
+  .account-sidebar nav a { padding: .65rem .85rem; }
+}
+
+
+/* 반응형 640px 이하 */
+@media (max-width: 640px) {
+  .container { width: calc(100% - 32px); }
+  .logo { font-size: 1.15rem; gap: .35rem; }
+  .logo img { width: 25px; height: 25px; }
+  .header-inner { gap: .5rem; }
+  .header-actions { gap: .4rem; }
+  .header-actions .btn { padding: .4rem .55rem; font-size: .75rem; }
+  .account-link { padding: .5rem .65rem; }
+  .account-link > svg:last-child { display: none; }
+  .page-section { padding-block: 28px 40px; }
+  .footer-inner { align-items: flex-start; gap: 1.5rem; flex-direction: column; }
+  .footer-right { width: 100%; justify-content: space-between; }
+  .guide-grid { grid-template-columns: 1fr; }
+  .guide-card { padding: 1.5rem; }
+  .account-sidebar nav a { gap: .4rem; font-size: 12px; padding: .6rem .5rem; }
+  .account-sidebar nav a svg { width: 16px; }
+}

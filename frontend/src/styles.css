@@ -1,0 +1,12 @@
+/* DealBridge global entry: order is intentional. */
+@import './shared/styles/tokens.css';
+@import './shared/styles/base.css';
+@import './shared/styles/components.css';
+@import './shared/styles/layout.css';
+@import './features/search/search.css';
+@import './features/auth/auth.css';
+@import './features/business/business.css';
+@import './features/listings/listings.css';
+@import './features/chat/chat.css';
+
+@import './features/favorites/favorite.css';

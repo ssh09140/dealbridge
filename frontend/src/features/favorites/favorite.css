@@ -1,0 +1,273 @@
+/* 검색 카드·상세·즐겨찾기 페이지에서 공통으로 쓰는 별 버튼 */
+.favorite-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 42px;
+  min-height: 42px;
+  padding: 9px 12px;
+  border: 1px solid #d5dfee;
+  border-radius: 9px;
+  background: #fff;
+  color: #8390a8;
+  font-weight: 650;
+  cursor: pointer;
+  transition: color .15s, background-color .15s, border-color .15s;
+}
+.favorite-button:hover { 
+  background: #fff8e8;
+  border-color: #eac66f;
+  color: #c68c13;
+}
+.favorite-button.is-active { 
+  color: #e8a817;
+  border-color: #f1dcab;
+  background: #fffaf0;
+}
+.favorite-button:disabled { 
+  cursor: default;
+  opacity: .65;
+}
+
+/* 기존 search.css의 .business-card button보다 구체적으로 지정한다. */
+.business-card .favorite-button { 
+  padding: 9px;
+  background: #fff;
+  color: #8390a8;
+  border-color: #d5dfee;
+}
+.business-card .favorite-button:hover { 
+  background: #fff8e8;
+  color: #c68c13;
+}
+.business-card .favorite-button.is-active { 
+  color: #e8a817;
+  background: #fffaf0;
+  border-color: #f1dcab;
+}
+
+.business-card-actions { 
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: stretch;
+  transform: translateY(-25px);
+}
+
+.business-card-actions .favorite-button { 
+  align-self: end;
+}
+
+.business-card-actions .business-detail-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  background: #eaf1ff;
+  color: #1450e8;
+  border-radius: 8px;
+  font-weight: 650;
+  white-space: nowrap;
+  }
+
+.business-card-actions .business-detail-link:hover { 
+  background: #d6e4ff;
+}
+
+.business-profile-actions { 
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.business-profile-actions .favorite-button { 
+  width: 100%;
+}
+
+/* 즐겨찾기 목록 */
+.favorites-panel { 
+  padding: 24px;
+}
+
+.favorites-toolbar { 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.favorites-toolbar h2 { 
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.1rem;
+}
+
+.favorites-toolbar h2 > svg { 
+  color: #e8a817;
+}
+
+.favorites-count { 
+  color: var(--color-primary);
+  font-size: .95rem;
+}
+
+.favorites-sort-label { 
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-muted);
+  font-size: .875rem;
+  white-space: nowrap;
+}
+
+.favorites-sort { 
+  min-width: 140px;
+}
+
+.favorites-list { 
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.favorite-card { 
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.favorite-card:hover { 
+  border-color: #b9c9e8;
+  box-shadow: var(--shadow-sm);
+}
+
+.favorite-card-image { 
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #eef3ff;
+  color: #2454b7;
+}
+
+.favorite-card-info { 
+  min-width: 0;
+  flex: 1;
+}
+
+.favorite-card-info h3 { 
+  display: inline;
+  font-size: 1rem;
+}
+
+.favorite-card-info a:hover { 
+  color: var(--color-primary);
+}
+
+.favorite-industry { 
+  display: inline-block;
+  margin-left: 10px;
+  padding: 3px 8px;
+  border-radius: 20px;
+  background: #eaf1ff;
+  color: #2454b7;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.favorite-card-info p { 
+  margin-top: 7px;
+  color: var(--color-muted);
+  font-size: .875rem;
+}
+
+.favorite-card-actions { 
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.favorite-detail-link { 
+  border: 1px solid #b9c9e8;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: .875rem;
+  font-weight: 650;
+  color: #1450e8;
+  white-space: nowrap;
+}
+
+.favorite-detail-link:hover { 
+  background: #eaf1ff;
+}
+
+.favorites-warning { 
+  margin-bottom: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fff7e6;
+  color: #946200;
+  font-size: .875rem;
+}
+
+.favorites-warning button { 
+  border: 0;
+  background: none;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  margin-left: 12px;
+}
+
+@media (max-width: 640px) {
+  .favorites-panel { 
+    padding: 14px;
+  }
+  .favorites-toolbar { 
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .favorite-card { 
+    padding: 12px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .favorite-card-image { 
+    width: 54px;
+    height: 54px;
+  }
+  .favorite-card-info { 
+    flex-basis: calc(100% - 70px);
+  }
+  .favorite-card-actions { 
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .business-card-actions { 
+    flex-direction: row;
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .business-profile-actions { 
+    width: 100%;
+  }
+}
+
+/* 선택된 별은 내부까지 선명한 노란색으로 표시한다. */
+.favorite-button.is-active svg { 
+  fill: #f4b400;
+  stroke: #d79500;
+}
+.favorite-button[aria-pressed="true"]:hover { 
+  background: #fff1c9;
+}

@@ -1,0 +1,27 @@
+.auth-main { flex: 1; display: flex; justify-content: center; align-items: flex-start; padding: 64px 20px 80px; background: radial-gradient(ellipse at 50% 0%, white, #f8faff 70%); }
+.auth-card { width: min(100%, 470px); padding: 36px 30px; }
+.auth-card--wide { width: min(100%, 660px); }
+.auth-heading { text-align: center; margin-bottom: 36px; }
+.auth-heading h1 { margin-bottom: 10px; font-size: 2rem; }
+.auth-heading .eyebrow { margin-bottom: 12px; }
+.auth-heading p:not(.eyebrow) { color: var(--color-muted); font-size: var(--text-sm); }
+.auth-form { display: flex; flex-direction: column; gap: 20px; }
+.auth-form .btn--navy { min-height: 48px; }
+.auth-switch { text-align: center; font-size: var(--text-sm); margin-top: 28px; color: var(--color-muted); }
+.auth-switch a { color: var(--color-primary); margin-left: .7rem; font-weight: 700; }
+.demo-login { border-top: 1px solid var(--color-border); padding-top: 22px; margin-top: 6px; }
+.demo-login p { text-align: center; color: var(--color-muted); font-size: 12px; margin-bottom: 12px; }
+.signup-steps { display: flex; justify-content: space-between; gap: 1rem; padding-bottom: 24px; border-bottom: 1px solid var(--color-border); margin-bottom: 26px; }
+.signup-steps li { display: flex; align-items: center; gap: .5rem; font-size: var(--text-xs); color: #8a93a7; }
+.signup-steps li > span { display: grid; place-items: center; width: 24px; height: 24px; border: 1px solid var(--color-border-strong); border-radius: 50%; }
+.signup-steps li.active { color: var(--color-navy); font-weight: 650; }
+.signup-steps li.active > span { border-color: var(--color-primary); color: white; background: var(--color-primary); }
+.signup-complete { padding-block: 32px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+.signup-complete p { max-width: 400px; }
+.success-icon { display: grid; place-items: center; width: 70px; height: 70px; color: var(--color-primary); background: var(--color-primary-soft); border-radius: 50%; }
+@media (max-width: 640px) {
+  .auth-main { padding: 25px 16px 50px; }
+  .auth-card { padding: 24px 6px; }
+  .auth-heading h1 { font-size: 1.7rem; }
+  .signup-steps { gap: .5rem; }
+}
